@@ -17,8 +17,8 @@ dependencies = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/YOUR_USERNAME/qdiag"
-Repository = "https://github.com/YOUR_USERNAME/qdiag"
+Homepage = "https://github.com/sebkaz/qdiag"
+Repository = "https://github.com/sebkaz/qdiag"
 
 [tool.setuptools.packages.find]
 where = ["src"]

@@ -21,19 +21,19 @@ any ansatz**. `C = 0` is a hard "no Type-B advantage"; `C > 0` is a necessary
 Directly from GitHub:
 
 ```bash
-pip install git+https://github.com/YOUR_USERNAME/qdiag.git
+pip install git+https://github.com/sebkaz/qdiag.git
 ```
 
 A specific tag/version:
 
 ```bash
-pip install git+https://github.com/YOUR_USERNAME/qdiag.git@v0.1.0
+pip install git+https://github.com/sebkaz/qdiag.git@v0.1.0
 ```
 
 Or clone and install in editable mode for development:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/qdiag.git
+git clone https://github.com/sebkaz/qdiag.git
 cd qdiag
 pip install -e .
 ```
